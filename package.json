@@ -1,0 +1,1 @@
+{"bin":{"sn6":"bin/sn6.js"},"description":"Write songs in a few lines of text or JavaScript, play them in the browser, export WAV and MIDI. Zero dependencies.","engines":{"node":">=18"},"exports":{".":"./src/song.js","./render":"./src/render.js"},"license":"MIT","name":"sn-6","scripts":{"serve":"node bin/sn6.js serve","test":"node --test"},"type":"module","version":"1.0.0"}
